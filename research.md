@@ -11,13 +11,16 @@
       <input type="search" id="paper-search" placeholder="Title, coauthor, journal…" autocomplete="off">
     </label>
     <label class="pf-topic">
-      <span class="pf-label">Topic</span>
+      <span class="pf-label">Show</span>
       <select id="paper-topic">
-        <option value="all">All topics</option>
-        <option value="environment">Environment</option>
-        <option value="mchealth">Maternal &amp; Child Health</option>
-        <option value="opioid">Opioids &amp; Substance Use</option>
-        <option value="hsystem">Health Care</option>
+        <option value="all">All papers</option>
+        <optgroup label="Paper type" id="paper-type-options"></optgroup>
+        <optgroup label="Topic">
+          <option value="environment">Environment</option>
+          <option value="mchealth">Maternal &amp; Child Health</option>
+          <option value="opioid">Opioids &amp; Substance Use</option>
+          <option value="hsystem">Health Care</option>
+        </optgroup>
       </select>
     </label>
   </div>
@@ -31,7 +34,7 @@
 
   <li data-topics="hsystem">
     <div class="paper-body">
-      <a href="https://www.konstantin-kunze.com/files/kunze_covid_policy.pdf">Pandemic Policies and Health Outcomes: Evidence from Medicare and Medicaid Claims Data</a>
+      🆕 <a href="https://www.konstantin-kunze.com/files/kunze_covid_policy.pdf">Pandemic Policies and Health Outcomes: Evidence from Medicare and Medicaid Claims Data</a>
       <div class="paper-coauthors">Konstantin Kunze, Meredith Adams, Daniel Guth, Grace Sventek, Elaine L. Hill</div>
       <div class="paper-journal"><em>Working Paper</em>, 2025</div>
     </div>
@@ -677,53 +680,70 @@ END OF WORK IN PROGRESS -->
 
 <script>
 (function () {
-  var items = Array.prototype.slice.call(document.querySelectorAll('ol.papers > li'));
-  var select = document.getElementById('paper-topic');
-  var search = document.getElementById('paper-search');
-  var count = document.getElementById('paper-count');
-  var empty = document.getElementById('paper-empty');
-  var topic = 'all';
-  var sectionNav = document.getElementById('paper-sections');
+  var items   = Array.prototype.slice.call(document.querySelectorAll('ol.papers > li'));
+  var select  = document.getElementById('paper-topic');
+  var typeOpt = document.getElementById('paper-type-options');
+  var search  = document.getElementById('paper-search');
+  var count   = document.getElementById('paper-count');
+  var empty   = document.getElementById('paper-empty');
+  var nav     = document.getElementById('paper-sections');
+  var choice  = 'all';            // 'all', a topic (e.g. 'opioid'), or a section id (e.g. 'working-papers')
+
+  // One entry per section (Working Papers, Published Papers, Book Chapters, Work in Progress…)
   var sections = Array.prototype.slice.call(document.querySelectorAll('ol.papers')).map(function (ol) {
     var h = ol.previousElementSibling;
     while (h && !/^H[1-6]$/.test(h.tagName)) h = h.previousElementSibling;
     if (!h || !h.id) return null;
-    var a = document.createElement('a');
+    var name = h.textContent.replace(/ and Preprints$/, '');
+    var a = document.createElement('a');                 // link in the row at the top
     a.href = '#' + h.id;
-    a.innerHTML = h.textContent.replace(/ and Preprints$/, '') + ' <span class="pf-n"></span>';
-    sectionNav.appendChild(a);
-    return { ol: ol, h: h, link: a, n: a.querySelector('.pf-n') };
+    a.innerHTML = name + ' <span class="pf-n"></span>';
+    nav.appendChild(a);
+    var o = document.createElement('option');            // entry in the dropdown
+    o.value = h.id; o.textContent = name;
+    typeOpt.appendChild(o);
+    Array.prototype.forEach.call(ol.children, function (li) { li._section = h.id; });
+    return { id: h.id, ol: ol, h: h, link: a, n: a.querySelector('.pf-n') };
   }).filter(Boolean);
+  var isSection = function (v) { return sections.some(function (x) { return x.id === v; }); };
+
   items.forEach(function (li) { li._text = li.textContent.toLowerCase(); });
 
-  function apply(push) {
+  function apply(updateUrl) {
     var q = search.value.trim().toLowerCase(), shown = 0;
     items.forEach(function (li) {
-      var t = (' ' + (li.getAttribute('data-topics') || '') + ' ');
-      var ok = (topic === 'all' || t.indexOf(' ' + topic + ' ') > -1) && (!q || li._text.indexOf(q) > -1);
+      var ok;
+      if (choice === 'all') ok = true;
+      else if (isSection(choice)) ok = li._section === choice;
+      else ok = (' ' + (li.getAttribute('data-topics') || '') + ' ').indexOf(' ' + choice + ' ') > -1;
+      ok = ok && (!q || li._text.indexOf(q) > -1);
       li.hidden = !ok; if (ok) shown++;
     });
-    // hide empty sections (and their links); show counts per section
     sections.forEach(function (sec) {
       var k = sec.ol.querySelectorAll('li:not([hidden])').length;
       sec.ol.hidden = sec.h.hidden = sec.link.hidden = (k === 0);
       sec.n.textContent = '(' + k + ')';
     });
-    select.value = topic;
-    count.textContent = (topic === 'all' && !q) ? items.length + ' papers' : shown + ' of ' + items.length + ' papers';
+    select.value = choice;
+    count.textContent = (choice === 'all' && !q) ? items.length + ' papers' : shown + ' of ' + items.length + ' papers';
     empty.hidden = shown > 0;
-    if (push) {
+    if (updateUrl) {
       var url = new URL(location.href);
-      if (topic === 'all') url.searchParams.delete('topic'); else url.searchParams.set('topic', topic);
+      url.hash = '';
+      if (choice === 'all') url.searchParams.delete('show'); else url.searchParams.set('show', choice);
+      url.searchParams.delete('topic');
       history.replaceState(null, '', url);
     }
   }
-  select.addEventListener('change', function () { topic = select.value; apply(true); });
-  search.addEventListener('input', function () { apply(false); });
-  document.getElementById('paper-reset').addEventListener('click', function () { topic = 'all'; search.value = ''; apply(true); });
 
-  var start = new URLSearchParams(location.search).get('topic');
-  if (start && select.querySelector('option[value="' + start + '"]')) topic = start;
+  select.addEventListener('change', function () { choice = select.value; apply(true); });
+  search.addEventListener('input', function () { apply(false); });
+  document.getElementById('paper-reset').addEventListener('click', function () { choice = 'all'; search.value = ''; apply(true); });
+
+  // Links like research.html?show=working-papers or ?show=opioid (old ?topic= links still work)
+  var params = new URLSearchParams(location.search);
+  var start = params.get('show') || params.get('topic');
+  if (start && select.querySelector('option[value="' + start + '"]')) choice = start;
   apply(false);
 })();
 </script>
