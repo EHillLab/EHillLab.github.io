@@ -31,7 +31,7 @@
 
   <li data-topics="hsystem">
     <div class="paper-body">
-      🆕 <a href="https://www.konstantin-kunze.com/files/kunze_covid_policy.pdf">Pandemic Policies and Health Outcomes: Evidence from Medicare and Medicaid Claims Data</a>
+      <a href="https://www.konstantin-kunze.com/files/kunze_covid_policy.pdf">Pandemic Policies and Health Outcomes: Evidence from Medicare and Medicaid Claims Data</a>
       <div class="paper-coauthors">Konstantin Kunze, Meredith Adams, Daniel Guth, Grace Sventek, Elaine L. Hill</div>
       <div class="paper-journal"><em>Working Paper</em>, 2025</div>
     </div>
