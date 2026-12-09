@@ -715,3 +715,21 @@ h3[hidden] {
   .home-topics { justify-content: center; }
   .home-cards { margin-top: 2rem; }
 }
+
+
+/* "Show more" toggle in the Affiliations card */
+.home-card details.more summary {
+  list-style: none;                 /* hide the default triangle */
+  cursor: pointer;
+  color: #01256E;
+  font-size: 0.88rem;
+  font-weight: 500;
+  margin-top: 0.2rem;
+}
+.home-card details.more summary::-webkit-details-marker { display: none; }
+.home-card details.more summary .less { display: none; }
+.home-card details.more[open] summary .all { display: none; }
+.home-card details.more[open] summary .less { display: inline; }
+.home-card details.more[open] { display: flex; flex-direction: column-reverse; }   /* toggle moves below the list when open */
+.home-card details.more summary:hover { text-decoration: underline; }
+.home-card details.more ul { margin-top: 0; }
