@@ -554,14 +554,18 @@ h3[hidden] {
 .home-hero {
   display: flex;
   gap: 2.25rem;
-  align-items: flex-start;
+  align-items: stretch;          /* photo runs the full height of the text */
   text-align: left;
   margin-top: 0.5rem;
 }
 
 .home-photo {
-  flex: 0 0 240px;
-  width: 240px;
+  flex: 0 0 290px;
+  width: 290px;
+  height: auto;
+  align-self: stretch;
+  object-fit: cover;             /* fill the height without distorting */
+  object-position: center 20%;   /* keep her face in frame */
   border-radius: 10px;
   box-shadow: 0 6px 20px rgba(1, 37, 110, 0.12);
 }
@@ -679,6 +683,6 @@ h3[hidden] {
 
 @media (max-width: 700px) {
   .home-hero { flex-direction: column; align-items: center; }
-  .home-photo { width: 200px; flex-basis: auto; }
+  .home-photo { width: 200px; flex-basis: auto; align-self: center; object-fit: initial; }
   .home-role { display: block; text-align: center !important; }
 }
