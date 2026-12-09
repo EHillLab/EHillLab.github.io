@@ -1,3 +1,7 @@
+<div class="simple-nav">
+  <a href="/">Home</a> | <a href="/research.html">Research</a> | <a href="/teaching.html">Teaching</a> | <a href="Elaine_L_Hill_CV.pdf">CV</a>
+</div>
+
 ## Selected Coverage
 
 **Featured Profile**
@@ -8,17 +12,17 @@
 
 **Social Distancing Has Merely Stabilized COVID-19 in the US**
 
-Selected Coverage: [13WAHM](https://13wham.com/news/local/u-of-r-cornell-study-social-distancing-stabilizes-but-does-not-reverse-covid-19-spread); 
+Selected Coverage: [13WHAM](https://13wham.com/news/local/u-of-r-cornell-study-social-distancing-stabilizes-but-does-not-reverse-covid-19-spread); 
 [University of Rochester](https://www.rochester.edu/coronavirus-update/rochester-researchers-find-social-distancing-has-stabilized-but-failed-to-reverse-the-spread-of-covid-19/); [FingerLakes.com](https://fingerlakes1.com/2020/05/13/study-finds-that-social-distancing-didnt-lead-to-a-decline-in-covid-19-cases/); 
 [Cornell Chronicle](https://news.cornell.edu/stories/2020/05/us-social-distancing-stabilized-did-not-reduce-spread)
 
 **Using Contributing Causes of Death Improves Prediction of Opioid Involvement in Unclassified Drug Overdoses in US Death Records**
 
-Selected Coverage: [The Atlantic](https://www.theatlantic.com/health/archive/2020/02/more-people-have-died-opioids-us-thought/607165/?fbclid=IwAR3KdFZpnIGN8FnyhNeA9AjRnmwMcsI6zH4Vj91FpnW8y9017kujUjD3GSg); 
-[ABC News](https://abcnews.go.com/Health/opioid-crisis-worse-thought-making-epidemic-harder-fight/story?id=69208304&fbclid=IwAR3D5sbqF-SuxuICiek7svxk4p-BhoXEYdInAnwe5mxxAtGPhLV0K1j5iCU); 
-[Newsweek](https://www.newsweek.com/opioid-related-deaths-u-s-higher-previously-thought-study-1489523?fbclid=IwAR3S-Nk67vQZ2leHobIpH_7gE1_YAo6EbyBgF9w307b2_bQkkKogqwrc0lc); 
-[NewScientist](https://www.newscientist.com/article/223a5606-us-opioid-crisis-100000-overdose-deaths-may-have-gone-uncounted/?fbclid=IwAR3qkDXp8z0f2l7mAqitWE_-rmjCJOUPzwKo2sFric5PxkVRapMtLdepoR8); 
-[The Washington Post](https://www.washingtonpost.com/.../2020/02/28/opioid-deaths/); 
+Selected Coverage: [The Atlantic](https://www.theatlantic.com/health/archive/2020/02/more-people-have-died-opioids-us-thought/607165/); 
+[ABC News](https://abcnews.go.com/Health/opioid-crisis-worse-thought-making-epidemic-harder-fight/story?id=69208304); 
+[Newsweek](https://www.newsweek.com/opioid-related-deaths-u-s-higher-previously-thought-study-1489523); 
+[NewScientist](https://www.newscientist.com/article/2235606-us-opioid-crisis-100000-overdose-deaths-may-have-gone-uncounted/); 
+[The Washington Post](https://www.washingtonpost.com/health/2020/02/28/opioid-deaths/); 
 [Scientific American](https://www.scientificamerican.com/article/fatal-opioid-overdoses-may-be-more-common-than-thought/)
 
 **Shale gas development and air pollution in Pennsylvania**
@@ -55,3 +59,8 @@ Selected Coverage: [Environmental Health News](https://www.ehn.org/fracking-link
 [Mother Nature Network, "Link found between fracking and low birth weight"](https://www.mnn.com/family/babies-pregnancy/blogs/link-found-between-fracking-and-low-birth-weight), July 20, 2012.
 
 [The Epoch Times, "Link Between Low Birth Weight and Fracking, Says New Research"](https://www.theepochtimes.com/link-between-low-birth-weight-and-fracking-says-new-research_1483443.html), July 19, 2012.
+
+
+<div class="site-footer">
+  <p>© 2026 Elaine L. Hill | elaine_hill@urmc.rochester.edu</p>
+</div>
