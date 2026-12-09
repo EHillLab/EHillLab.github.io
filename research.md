@@ -17,13 +17,13 @@
         <optgroup label="Paper type" id="paper-type-options"></optgroup>
         <optgroup label="Topic">
           <option value="environment">Environment</option>
-          <option value="air">&nbsp;&nbsp;Air Pollution</option>
-          <option value="water">&nbsp;&nbsp;Water Pollution</option>
+          <option value="air">Air Pollution</option>
+          <option value="water">Water Pollution</option>
           <option value="maternal">Maternal Health</option>
           <option value="children">Children's Health</option>
           <option value="opioid">Opioids &amp; Substance Use</option>
           <option value="healthcare">Health Care</option>
-          <option value="covid">&nbsp;&nbsp;COVID-19</option>
+          <option value="covid">COVID-19</option>
         </optgroup>
       </select>
     </label>
@@ -38,7 +38,7 @@
 
   <li data-topics="healthcare covid">
     <div class="paper-body">
-       <a href="https://www.konstantin-kunze.com/files/kunze_covid_policy.pdf">Pandemic Policies and Health Outcomes: Evidence from Medicare and Medicaid Claims Data</a>
+     <a href="https://www.konstantin-kunze.com/files/kunze_covid_policy.pdf">Pandemic Policies and Health Outcomes: Evidence from Medicare and Medicaid Claims Data</a>
       <div class="paper-coauthors">Konstantin Kunze, Meredith Adams, Daniel Guth, Grace Sventek, Elaine L. Hill</div>
       <div class="paper-journal"><em>Working Paper</em>, 2025</div>
     </div>
