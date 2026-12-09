@@ -327,7 +327,7 @@
     <div class="paper-body">
       <a href="https://www.journals.uchicago.edu/doi/full/10.1086/721430">Air Quality Impacts of Shale Gas Development in Pennsylvania</a>
       <div class="paper-coauthors">with Ruohao Zhang, Huan Li, Neha Khanna, Alan Krupnick &amp; Daniel M. Sullivan</div>
-      <div class="paper-journal"><em>Journal of the Association of Environmental and Resource Economists</em>, 2023<br>[Coverage: <a href="https://www.ehn.org/fracking-pennsylvania-deaths">Environmental Health News</a>;         <a href="https://www.binghamton.edu/news/story/2496/study-air-pollution-from-fracking-linked-to-deaths-in-pennsylvania">Binghamton University News</a>; WBNG Channnel 12]</div>
+      <div class="paper-journal"><em>Journal of the Association of Environmental and Resource Economists</em>, 2023<br>[Coverage: <a href="https://www.ehn.org/fracking-pennsylvania-deaths">Environmental Health News</a>;         <a href="https://www.binghamton.edu/news/story/2496/study-air-pollution-from-fracking-linked-to-deaths-in-pennsylvania">Binghamton University News</a>; WBNG Channel 12]</div>
     </div>
   </li>
   <li data-topics="environment air">
@@ -381,7 +381,7 @@
   </li>
   <li data-topics="maternal children healthcare covid">
     <div class="paper-body">
-      <a href="https://www.ajog.org/article/S0002-9378(20">The Geographical Correlation Between Historical Preterm Birth Disparities and COVID-19 Burden</a>
+      <a href="https://link.springer.com/article/10.1007/s43032-022-01076-w">The Geographical Correlation Between Historical Preterm Birth Disparities and COVID-19 Burden</a>
       <div class="paper-coauthors">with PS Marinescu, C Olson-Chen, JC Glantz, SJ Hollenbach</div>
       <div class="paper-journal"><em>Reproductive Sciences</em>, 2022</div>
     </div>
