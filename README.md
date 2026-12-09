@@ -44,6 +44,15 @@
       <li><a href="https://www.hajim.rochester.edu/dsc/index.html">Goergen Institute for Data Science and Artificial Intelligence</a></li>
       <li><a href="https://www.urmc.rochester.edu/environmental-health-sciences">Environmental Health Sciences Center</a></li>
     </ul>
+    <details class="more">
+      <summary><span class="all">Show more ↓</span><span class="less">Show fewer ↑</span></summary>
+      <ul>
+        <li><a href="https://www.urmc.rochester.edu/institute-for-human-health-and-the-environment">Institute for Human Health and the Environment</a></li>
+        <li><a href="https://www.urmc.rochester.edu/cancer-institute">Wilmot Cancer Institute</a></li>
+        <li><a href="https://www.urmc.rochester.edu/university-of-rochester-aging-institute">UR Aging Institute</a></li>
+        <li><a href="https://www.urmc.rochester.edu/community-health">Center for Community Health &amp; Prevention</a></li>
+      </ul>
+    </details>
   </div>
 
   <div class="home-card">
