@@ -682,8 +682,36 @@ h3[hidden] {
   .home-cards { grid-template-columns: 1fr; }
 }
 
+/* Tablets / narrow windows: keep side by side, but photo at its natural shape */
+@media (max-width: 900px) {
+  .home-hero { gap: 1.5rem; }
+  .home-photo {
+    flex: 0 0 230px;
+    width: 230px;
+    align-self: flex-start;
+    object-fit: initial;
+  }
+}
+
+/* Phones: stack, with a large centred photo */
 @media (max-width: 700px) {
-  .home-hero { flex-direction: column; align-items: center; }
-  .home-photo { width: 200px; flex-basis: auto; align-self: center; object-fit: initial; }
-  .home-role { display: block; text-align: center !important; }
+  .home-hero { flex-direction: column; align-items: center; gap: 1.25rem; }
+  .home-photo {
+    flex: none;
+    width: 80%;
+    max-width: 320px;
+    height: auto;
+    align-self: center;
+  }
+  .home-intro { width: 100%; }
+  .home-role {
+    display: block;
+    text-align: center !important;
+    font-size: 1rem;
+  }
+  .home-links { justify-content: center; }
+  .home-section { margin-top: 2rem; }
+  .home-section h2 { text-align: center; }
+  .home-topics { justify-content: center; }
+  .home-cards { margin-top: 2rem; }
 }
