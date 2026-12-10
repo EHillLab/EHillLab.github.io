@@ -2,9 +2,12 @@
 title: Research
 ---
 
-<div class="simple-nav">
-  <a href="/">Home</a> | <a href="/research.html">Research</a> | <a href="/teaching.html">Teaching</a> | <a href="Elaine_L_Hill_CV.pdf">CV</a>
-</div>
+<nav class="simple-nav" aria-label="Main menu">
+  <a href="/">Home</a>
+  <a href="/research.html" aria-current="page">Research</a>
+  <a href="/teaching.html">Teaching</a>
+  <a href="/Elaine_L_Hill_CV.pdf">CV</a>
+</nav>
 
 <nav class="pf-sections" id="paper-sections" aria-label="Jump to section"></nav>
 
