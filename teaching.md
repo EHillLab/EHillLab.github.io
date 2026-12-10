@@ -5,19 +5,36 @@ title: Teaching
   <a href="/">Home</a> | <a href="/research.html">Research</a> | <a href="/teaching.html">Teaching</a> | <a href="Elaine_L_Hill_CV.pdf">CV</a>
 </div>
 
+<div class="teach-page">
 
-**PHD TEACHING:<br>**
-**Advanced Quantitative Methods** (Fall 2015- )<br>
-Graduate level (PhD 2nd year)<br>
+<h2>Teaching</h2>
 
-**Advanced Health Economics II** (Spring 2015- )<br>
-Graduate level (PhD 2nd year)<br>
+<div class="teach-courses">
+  <div class="teach-course">
+    <span class="teach-type">PhD course</span>
+    <span class="teach-name">Advanced Quantitative Methods</span>
+    <span class="teach-level">Graduate level (PhD 2nd year)</span>
+    <span class="teach-when">Fall 2015 – present</span>
+  </div>
+  <div class="teach-course">
+    <span class="teach-type">PhD course</span>
+    <span class="teach-name">Advanced Health Economics II</span>
+    <span class="teach-level">Graduate level (PhD 2nd year)</span>
+    <span class="teach-when">Spring 2015 – present</span>
+  </div>
+  <div class="teach-course">
+    <span class="teach-type">Guest lecture</span>
+    <span class="teach-name">Environmental and Occupational Epidemiology</span>
+    <span class="teach-when">2015 – present</span>
+  </div>
+  <div class="teach-course">
+    <span class="teach-type">Guest lecture</span>
+    <span class="teach-name">Epidemiology</span>
+    <span class="teach-when">2015 – present</span>
+  </div>
+</div>
 
-**GUEST LECTURES:<br>**
-**Environmental and Occupational Epidemiology** (2015--)<br>
-
-**Epidemiology** (2015--)<br>
-
+</div>
 
 <div class="site-footer">
   <p>© 2026 Elaine L. Hill | elaine_hill@urmc.rochester.edu</p>
