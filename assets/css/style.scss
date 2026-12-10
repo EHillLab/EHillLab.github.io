@@ -949,7 +949,8 @@ h3[hidden] {
 }
 
 .markdown-body h3[id]::after,
-.section-title::after {
+.section-title::after,
+.press-page h2::after {                /* also under "Press & Media" */
   content: "";
   display: block;
   width: 40px;
