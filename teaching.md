@@ -10,7 +10,7 @@ title: Teaching
 
 <div class="teach-page">
 
-<h2>Teaching</h2>
+<h3 class="section-title">Courses</h3>
 
 <div class="teach-courses">
   <div class="teach-course">
