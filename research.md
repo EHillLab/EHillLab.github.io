@@ -63,7 +63,7 @@ title: Research
 
 ### Published Papers {#published-papers}
  <ol class="papers" style="--start: 0;"> 
-  <li data-topics="environment">
+  <li data-topics="environment water">
     <div class="paper-body">
       <a href="https://www.nber.org/papers/w30661">Who Benefits from Hazardous Waste Cleanups? Evidence from the Housing Market</a>
       <div class="paper-coauthors">with Alecia Cassidy and Lala Ma</div>
@@ -113,7 +113,7 @@ title: Research
     </div>
   </li>
 
-  <li data-topics="environment">
+  <li data-topics="environment air water">
     <div class="paper-body">
       <a href="https://www.sciencedirect.com/science/article/abs/pii/S0928765525000399">Negotiations of Oil and Gas Auxiliary Lease Clauses: Evidence from Pennsylvania's Marcellus Shale</a>
       <div class="paper-coauthors">with Max Harleman and Pramod Manohar</div>
@@ -282,7 +282,7 @@ title: Research
       <div class="paper-journal"><em>Environment International</em>, 2023</div>
     </div>
   </li>
-  <li data-topics="maternal healthcare covid">
+  <li data-topics="maternal healthcare covid children">
     <div class="paper-body">
       <a href="https://pubmed.ncbi.nlm.nih.gov/38543923/">Pregnancy Outcomes among Pregnant Persons after COVID-19 Vaccination: Assessing Vaccine Safety in Retrospective Cohort Analysis of U.S. National COVID Cohort Collaborative (N3C)</a>
       <div class="paper-coauthors">Emily A. G. Faherty, Kenneth J. Wilkins, Sara Jones, Anup Challa, Qiuyuan Qin, Lauren E. Chan, Courtney Olson-Chen, Jessica L. Tarleton, Michael N. Liebman, Federico Mariona, Elaine L. Hill, Rena C. Patel, and The N3C Consortium</div>
@@ -303,7 +303,7 @@ title: Research
       <div class="paper-journal"><em>JAMIA Open</em>, 2024</div>
     </div>
   </li>
-  <li data-topics="environment maternal children">
+  <li data-topics="environment air maternal children">
     <div class="paper-body">
       <a href="https://www.journals.uchicago.edu/doi/abs/10.1086/724218">The Impact of Oil and Gas Extraction on Infant Health</a>
       <div class="paper-journal"><em>American Journal of Health Economics</em>, 2024<br>[NBER WP 30684]</div>
@@ -351,21 +351,21 @@ title: Research
       <div class="paper-journal"><em>BMC Medicine</em>, 2023</div>
     </div>
   </li>
-  <li data-topics="environment">
+  <li data-topics="environment air water">
     <div class="paper-body">
       <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10880506/">Multiple Dimensions of Environmental Justice and Oil and Gas Development in Pennsylvania</a>
       <div class="paper-coauthors">with Wil Lieberman-Cribbin, Xin Fang, Rachel Morello-Frosch, David J.X. Gonzalez, Nicole Deziel, Jonathan Buonocore, Joan A. Casey</div>
       <div class="paper-journal"><em>Environmental Justice</em>, 2023</div>
     </div>
   </li>
-  <li data-topics="environment air children">
+  <li data-topics="environment air children maternal">
     <div class="paper-body">
       <a href="https://www.science.org/doi/10.1126/sciadv.abp8281">A Population-Based Cohort Study of Traffic Congestion and Infant Growth Using Connected Vehicle Data</a>
       <div class="paper-coauthors">with MD Willis, D Schrank, C Xu, L Harris, BR Ritz, P Hystad</div>
       <div class="paper-journal"><em>Science Advances</em>, 2022</div>
     </div>
   </li>
-  <li data-topics="environment opioid">
+  <li data-topics="environment opioid air water">
     <div class="paper-body">
       <a href="https://www.sciencedirect.com/science/article/abs/pii/S0095069622000614">Mortality During Resource Booms and Busts</a>
       <div class="paper-coauthors">with Andrew Boslett</div>
@@ -423,7 +423,7 @@ title: Research
     </div>
   </li>
 
-  <li data-topics="environment maternal">
+  <li data-topics="environment air maternal">
     <div class="paper-body">
       <a href="https://academic.oup.com/ije/article/51/2/525/6460278">Associations Between Residential Proximity to Oil and Gas Extraction and Hypertensive Conditions During Pregnancy: A Difference-in-Differences Analysis in Texas, 1996-2009</a>
       <div class="paper-coauthors">Mary D Willis, Elaine L Hill, Molly L Kile, Susan Carozza, Perry Hystad</div>
@@ -437,7 +437,7 @@ title: Research
       <div class="paper-journal"><em>Science</em>, 2021</div>
     </div>
   </li>
-  <li data-topics="maternal">
+  <li data-topics="maternal children">
     <div class="paper-body">
       <a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2784593">Associations Between Historically Redlined Districts and Racial Disparities in Current Obstetric Outcomes</a>
       <div class="paper-coauthors">Stefanie J. Hollenbach, Loralei L. Thornburg, J. Christopher Glantz, Elaine Hill</div>
@@ -451,14 +451,14 @@ title: Research
       <div class="paper-journal"><em>The Journal of Clinical Hypertension</em>, 2021</div>
     </div>
   </li>
-  <li data-topics="environment">
+  <li data-topics="environment air water">
     <div class="paper-body">
       <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-resource-110320-092648">Economic, Environmental, and Health Impacts of the Fracking Boom</a>
       <div class="paper-coauthors">Katie Black, Andrew Boslett, Elaine Hill, Lala Ma, Shawn McCoy</div>
       <div class="paper-journal"><em>Annual Review of Resource Economics</em>, 2021</div>
     </div>
   </li>
-  <li data-topics="environment maternal children">
+  <li data-topics="environment air maternal children">
     <div class="paper-body">
       <a href="https://pubmed.ncbi.nlm.nih.gov/34287013/">Associations between Residential Proximity to Oil and Gas Drilling and Term Birth Weight and Small-for-Gestational-Age Infants in Texas: A Difference-in-Differences Analysis</a>
       <div class="paper-coauthors">Mary D. Willis, Elaine L. Hill, Andrew Boslett, Molly L. Kile, Susan E. Carozza, and Perry Hystad</div>
@@ -486,21 +486,21 @@ title: Research
       <div class="paper-journal"><em>The American Journal of Drug and Alcohol Abuse</em>, 2021</div>
     </div>
   </li>
-  <li data-topics="environment">
+  <li data-topics="environment air">
     <div class="paper-body">
       <a href="https://www.sciencedirect.com/science/article/abs/pii/S0928765521000051">Rural Light Pollution from Shale Gas Development and Associated Sleep and Subjective Well-Being</a>
       <div class="paper-coauthors">Andrew Boslett, Elaine Hill, Lala Ma, Lujia Zhang</div>
       <div class="paper-journal"><em>Resource and Energy Economics</em>, 2021</div>
     </div>
   </li>
-  <li data-topics="environment">
+  <li data-topics="environment air">
     <div class="paper-body">
       <a href="https://pubmed.ncbi.nlm.nih.gov/33581094/">Acute Myocardial Infarction Associated with Unconventional Natural Gas Development: Evidence from a Natural Experiment</a>
       <div class="paper-coauthors">Alina Denham, Mary Willis, Daniel Croft, Linxi Liu, and Elaine Hill</div>
       <div class="paper-journal"><em>Environmental Research</em>, 2021</div>
     </div>
   </li>
-  <li data-topics="environment air">
+  <li data-topics="environment air healthcare">
     <div class="paper-body">
       <a href="https://www.sciencedirect.com/science/article/pii/S1309104221000295">Health and Charge Benefits from Decreasing PM2.5 Concentrations in New York State: Effects of Changing Compositions</a>
       <div class="paper-coauthors">Philip K. Hopke and Elaine L. Hill</div>
@@ -570,7 +570,7 @@ title: Research
       <div class="paper-journal"><em>Journal of the American Medical Informatics Association</em>, 26(8-9), 2019</div>
     </div>
   </li>
-  <li data-topics="environment">
+  <li data-topics="environment air">
     <div class="paper-body">
       <a href="https://www.sciencedirect.com/science/article/abs/pii/S092876551830232X">Shale Gas Transmission and Housing Prices</a>
       <div class="paper-coauthors">with Andy Boslett</div>
@@ -584,27 +584,27 @@ title: Research
       <div class="paper-journal"><em>Journal of Health Economics</em>, Vol.65, 2019<br>Also as NBER WP 23768. [Coverage: STAT, Scientific American, Modern Health Care]</div>
     </div>
   </li>
-  <li data-topics="environment">
+  <li data-topics="environment air">
     <div class="paper-body">
       <a href="https://pubmed.ncbi.nlm.nih.gov/30677623/">Unconventional Natural Gas Development and Hospitalizations: Evidence from Pennsylvania, 2003-2014</a>
       <div class="paper-coauthors">with Alina Denham, Mary Willis, and Alexis Zavez</div>
       <div class="paper-journal"><em>Public Health</em>, Vol. 168, 2019</div>
     </div>
   </li>
-  <li data-topics="environment maternal children">
+  <li data-topics="environment air maternal children">
 <div class="paper-body">
       <a href="https://www.sciencedirect.com/science/article/abs/pii/S0167629617304174">Shale Gas Development and Infant Health: Evidence from Pennsylvania</a>
       <div class="paper-journal"><em>Journal of Health Economics</em>, Vol. 61, 2018<br>[Coverage: <a href="https://dotearth.blogs.nytimes.com/2012/07/25/when-publicity-precedes-peer-review-in-fight-over-gas-impacts/">The New York Times</a>; <a href="https://www.scientificamerican.com/article/drilling-for-certainty-the-latest-in-fracking-health-studies/">Scientific American</a>; <a href="https://www.theepochtimes.com/link-between-low-birth-weight-and-fracking-says-new-research_1483443.html">The Epoch Times</a>; <a href="https://www.sciencedaily.com/releases/2022/04/220411113736.htm">ScienceDaily</a>; <a href="https://www.eurekalert.org/news-releases/950325">EurekAlert</a>; <a href="https://www.mnn.com/family/babies-pregnancy/blogs/link-found-between-fracking-and-low-birth-weight">Mother Nature Network</a>; <a href="https://www.syracuse.com/news/2014/03/fracking_health_effects_study.html">Syracuse.com</a>; <a href="https://everythingbirthblog.com/2012/07/24/fracking-and-low-birth-weight-linked/">Everything Birth Blog</a>]</div>
     </div>
   </li>
-  <li data-topics="environment children">
+  <li data-topics="environment air children">
     <div class="paper-body">
       <a href="https://pubmed.ncbi.nlm.nih.gov/29936288/">Unconventional Natural Gas Development and Pediatric Asthma Hospitalizations in Pennsylvania</a>
       <div class="paper-coauthors">with Mary D. Willis, Todd A. Jusko, and Jill S. Halterman</div>
       <div class="paper-journal"><em>Environmental Research</em>, 2018</div>
     </div>
   </li>
-  <li data-topics="environment">
+  <li data-topics="environment air water">
     <div class="paper-body">
       <a href="https://www.sciencedirect.com/science/article/abs/pii/S0272494417301858">Psychosocial Implications of Unconventional Natural Gas Development: Quality of Life in Ohio's Guernsey and Noble Counties</a>
       <div class="paper-coauthors">with Michael P. Fisher, Alex Mayer, Kaitlin Vollet, and Erin N. Haynes</div>
@@ -646,7 +646,7 @@ title: Research
       <div class="paper-journal"><em>Applied Clinical Informatics</em>, Vol 7: Issue 3 2016</div>
     </div>
   </li>
-  <li data-topics="environment">
+  <li data-topics="environment air water">
     <div class="paper-body">
       <a href="https://pubs.acs.org/doi/10.1021/acs.est.5b02892">The Environmental and Economic Effects of Localizing Food Supply Chains: Dairy in the Northeast US</a>
       <div class="paper-coauthors">with Xi He, Miguel Gomez, Charles Nicholson and Oliver Gao</div>
@@ -664,7 +664,7 @@ title: Research
 
 ### Book Chapters {#book-chapters}
 <ol class="papers" style="--start: 0;">
-  <li data-topics="children">
+  <li data-topics="maternal children">
     <div class="paper-body">
       <a href="https://www.emerald.com/books/edited-volume/12881/chapter-abstract/83253544/Birth-Spacing-and-Educational-Outcomes?redirectedFrom=fulltext">Birth Spacing and Educational Outcomes</a>
       <div class="paper-coauthors">with David Slusky</div>
