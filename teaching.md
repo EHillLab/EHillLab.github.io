@@ -1,9 +1,12 @@
 ---
 title: Teaching
 ---
-<div class="simple-nav">
-  <a href="/">Home</a> | <a href="/research.html">Research</a> | <a href="/teaching.html">Teaching</a> | <a href="Elaine_L_Hill_CV.pdf">CV</a>
-</div>
+<nav class="simple-nav" aria-label="Main menu">
+  <a href="/">Home</a>
+  <a href="/research.html">Research</a>
+  <a href="/teaching.html" aria-current="page">Teaching</a>
+  <a href="/Elaine_L_Hill_CV.pdf">CV</a>
+</nav>
 
 <div class="teach-page">
 
