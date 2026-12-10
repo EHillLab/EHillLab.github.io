@@ -1,0 +1,21 @@
+# Work in Progress papers for the Research page (research.md).
+# To add a paper, copy one block (from "- title:" down) and edit it.
+# topics: any of environment air water maternal children opioid healthcare covid (separated by spaces)
+# Put text in "double quotes". When a paper gets a working-paper or journal version,
+# delete it here and add it to the right section in research.md.
+
+- title: "Do Opioid Treatment Programs Prevent Drug Overdoses? A Medicaid Claims and Mortality Analysis from 1999–2023"
+  coauthors: "with Daniel Guth, Konstantin Kunze, E. A. Taylor, J. Cantor, and T. Nguyen"
+  topics: "opioid healthcare"
+
+- title: "Wildfire Smoke and Drug Overdoses"
+  coauthors: "with Konstantin Kunze, J. Mullins, I. Bryant-Sheth, and S. Neller"
+  topics: "environment air opioid"
+
+- title: "Medicaid Coverage Continuity Among Adults with Opioid Use Disorder before and during the COVID-19 Pandemic"
+  coauthors: "with D. Naghibi, Aniket Patil, and Daniel Guth"
+  topics: "opioid healthcare covid"
+
+- title: "Did the MAT Act Increase Access to Buprenorphine Among Publicly Insured Populations?"
+  coauthors: "with Daniel Guth and D. Naghibi"
+  topics: "opioid healthcare"

@@ -674,18 +674,18 @@ title: Research
 </ol>
 
 
-<!-- WORK IN PROGRESS: to show this section (and its link at the top), delete this comment line and the closing one below, then add papers.
 ### Work in Progress {#work-in-progress}
-
+<!-- The papers in this section come from _data/work_in_progress.yml. Edit that file, not this list. -->
 <ol class="papers" style="--start: 0;">
-  <li data-topics="environment">
+{%- for p in site.data.work_in_progress %}
+  <li data-topics="{{ p.topics }}">
     <div class="paper-body">
-      Paper title (no link needed)
-      <div class="paper-coauthors">with Coauthor One and Coauthor Two</div>
+      {{ p.title | escape }}
+      <div class="paper-coauthors">{{ p.coauthors | escape }}</div>
     </div>
   </li>
+{%- endfor %}
 </ol>
-END OF WORK IN PROGRESS -->
 
 <p class="pf-empty" id="paper-empty" hidden>No papers match. <button type="button" id="paper-reset">Clear filters</button></p>
 
