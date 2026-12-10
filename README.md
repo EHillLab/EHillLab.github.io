@@ -6,7 +6,7 @@
   <img src="elaine_image1.jpg" alt="Elaine L. Hill" class="home-photo">
 
   <div class="home-intro">
-    <p class="home-role">Dean's Professor of Public Health Sciences<br>Professor of Economics and of Obstetrics &amp; Gynecology<br><span>University of Rochester</span></p>
+    <p class="home-role">Dean's Professor of Public Health Sciences<br>Professor of Economics<br>Professor of Obstetrics &amp; Gynecology<br><span>University of Rochester</span></p>
 
     <p>Elaine Hill is the Dean's Professor in the Public Health Sciences, and a Professor of Economics and of Obstetrics &amp; Gynecology at the University of Rochester. She is a health and environmental economist and her research focuses on the intersection of health, health policy, the environment, and human capital formation.</p>
 
