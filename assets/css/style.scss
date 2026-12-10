@@ -964,3 +964,13 @@ h3[hidden] {
   text-align: left;
   margin: 0.5rem 0 1.25rem 0 !important;
 }
+
+/* Small labels never get the yellow line, even if the site adds ids to them:
+   the box titles on the home page (Affiliations, Press & media, Contact)
+   and the labels on the Press page (Featured profiles, Selected coverage) */
+.home-card h3::after,
+.press-label::after,
+.home-section h2::after {
+  content: none !important;
+  display: none !important;
+}
