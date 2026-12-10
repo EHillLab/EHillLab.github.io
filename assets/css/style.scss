@@ -42,29 +42,42 @@ header a {
    NAVIGATION
    =================================== */
 .simple-nav {
-  text-align: center;
-  margin: 25px 0 40px 0;
-  padding-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 2rem;             /* space between menu items (replaces the | bars) */
+  margin: 13px 0 40px 0;
+  padding: 12px 0 14px 0;
   border-bottom: 1px solid #e5e5e5;
   font-size: 16px;
-  position: sticky;
+  position: sticky;              /* stays at the top while scrolling */
   top: 0;
   background: white;
   z-index: 1000;
 }
 
 .simple-nav a {
-  /* color: #005595; */
   color: #01256E;
-  text-decoration: none;
-  margin: 0 8px;
+  text-decoration: none !important;
   font-weight: 500;
-  transition: color 0.2s;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
 }
 
 .simple-nav a:hover {
   color: #003d6b;
-  text-decoration: underline;
+  border-bottom-color: #cbd5e1;  /* light grey line on hover */
+}
+
+/* Current page: bold, with the Dandelion Yellow line */
+.simple-nav a[aria-current="page"] {
+  font-weight: 600;
+  border-bottom-color: #FFD82B;
+}
+
+@media (max-width: 480px) {
+  .simple-nav { gap: 0.25rem 1.25rem; font-size: 15px; }
 }
 
 /* ===================================
