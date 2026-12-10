@@ -733,3 +733,101 @@ h3[hidden] {
 .home-card details.more[open] { display: flex; flex-direction: column-reverse; }   /* toggle moves below the list when open */
 .home-card details.more summary:hover { text-decoration: underline; }
 .home-card details.more ul { margin-top: 0; }
+
+
+/* ===================================
+   PRESS & MEDIA PAGE
+   =================================== */
+.press-page { text-align: left; }
+
+.press-page h2 {
+  border: 0 !important;
+  margin: 0.5rem 0 1.5rem 0 !important;
+}
+
+.press-label {
+  font-size: 0.8rem !important;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #666;
+  margin: 2rem 0 0.9rem 0 !important;
+}
+
+/* Featured profiles: two cards, same look as the home page cards */
+.press-featured {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.press-feature {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  background: #f5f7fb;
+  border-top: 2px solid #FFD82B;
+  border-radius: 10px;
+  padding: 1.15rem 1.35rem;
+  text-decoration: none !important;
+  transition: box-shadow 0.2s;
+}
+
+.press-feature:hover { box-shadow: 0 4px 14px rgba(1, 37, 110, 0.12); }
+
+.press-outlet {
+  font-weight: 600;
+  color: #01256E;
+}
+
+.press-headline {
+  color: #333;
+  line-height: 1.45;
+}
+
+.press-date {
+  font-size: 0.85rem;
+  color: #8a8a80;
+}
+
+/* One block per study */
+.press-item {
+  padding: 1.1rem 0 1.2rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.press-item:last-child { border-bottom: 0; }
+
+.press-study a {
+  color: #222 !important;
+  font-weight: 500;
+  text-decoration: underline dotted #aaa;
+  text-underline-offset: 3px;
+}
+
+.press-study a:hover { color: #01256E !important; }
+
+/* Outlet pills, same style as the Research areas pills */
+.press-outlets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.6rem;
+}
+
+.press-outlets a {
+  background: #eaeef6;
+  font-size: 0.88rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  text-decoration: none !important;
+}
+
+.press-outlets a:hover {
+  background: #01256E;
+  color: #fff !important;
+}
+
+@media (max-width: 700px) {
+  .press-featured { grid-template-columns: 1fr; }
+}
