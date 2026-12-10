@@ -936,3 +936,30 @@ h3[hidden] {
   .simple-nav { font-size: 15px; }
   .home-links a { font-size: 14.4px; }   /* home buttons keep their original size */
 }
+
+
+/* ===================================
+   SECTION HEADINGS: short Dandelion Yellow line underneath
+   Research page ("Working Papers and Preprints", "Published Papers", ...)
+   and the "Courses" heading on the Teaching page
+   =================================== */
+.markdown-body h3[id],
+.section-title {
+  border: 0 !important;
+}
+
+.markdown-body h3[id]::after,
+.section-title::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;                         /* same weight as her other yellow lines */
+  background: #FFD82B;                 /* Dandelion Yellow */
+  border-radius: 2px;
+  margin-top: 0.45rem;
+}
+
+.section-title {
+  text-align: left;
+  margin: 0.5rem 0 1.25rem 0 !important;
+}
