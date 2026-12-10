@@ -787,7 +787,7 @@ h3[hidden] {
 
 .press-date {
   font-size: 0.85rem;
-  color: #8a8a80;
+  color: #666;                   /* readable grey (5.3:1 on the card) */
 }
 
 /* One block per study */
@@ -830,4 +830,65 @@ h3[hidden] {
 
 @media (max-width: 700px) {
   .press-featured { grid-template-columns: 1fr; }
+}
+
+
+/* ===================================
+   TEACHING PAGE
+   All courses and guest lectures as cards, two per row
+   =================================== */
+.teach-page { text-align: left; }
+
+.teach-page h2 {
+  border: 0 !important;
+  margin: 0.5rem 0 1.5rem 0 !important;
+}
+
+.teach-courses {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+/* Same look as the home page cards */
+.teach-course {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  background: #f5f7fb;
+  border-top: 2px solid #FFD82B;
+  border-radius: 10px;
+  padding: 1.2rem 1.4rem;
+}
+
+/* Small grey label: "PhD course" / "Guest lecture" */
+.teach-type {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #666;                   /* readable grey (5.3:1 on the card) */
+}
+
+.teach-name {
+  font-weight: 600;
+  color: #01256E;
+  line-height: 1.35;
+}
+
+.teach-level {
+  color: #333;
+  font-size: 0.92rem;
+}
+
+/* Date sits at the bottom of every card so the row lines up */
+.teach-when {
+  font-size: 0.85rem;
+  color: #666;                   /* readable grey (5.3:1 on the card) */
+  margin-top: auto;
+  padding-top: 0.35rem;
+}
+
+@media (max-width: 600px) {
+  .teach-courses { grid-template-columns: 1fr; }
 }
