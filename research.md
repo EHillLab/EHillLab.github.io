@@ -40,7 +40,7 @@ title: Research
 
 
 
-### Working Papers and Preprints {#working-papers}
+### Working Papers {#working-papers}
 <ol class="papers" style="--start: 0;">
 
   <li data-topics="healthcare covid">
