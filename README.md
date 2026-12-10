@@ -57,7 +57,7 @@
 
   <div class="home-card">
     <h3>Press &amp; media</h3>
-    <p>Her research has been covered by <em>The Atlantic</em>, <em>The Washington Post</em>, <em>Scientific American</em>, <em>The New York Times</em>, and others.</p>
+    <p>Her research has been covered by <em>The Atlantic</em>, <em>The Washington Post</em>, <em>The New York Times</em>, <em>Scientific American</em>, <em>ABC News</em>, <em>Newsweek</em>, <em>New Scientist</em>, <em>STAT</em>, and others. She was also featured on the <em>NIH Director's Blog</em>.</p>
     <p><a href="news_media.html">Selected press and media coverage →</a></p>
   </div>
 
