@@ -905,3 +905,21 @@ h3[hidden] {
 @media (max-width: 600px) {
   .teach-courses { grid-template-columns: 1fr; }
 }
+
+
+/* ===================================
+   RESEARCH PAGE: COVERAGE / NBER LINKS
+   Links in the journal line (e.g. [NBER WP …] [Coverage: …]) are grey
+   with a dotted underline, so only the paper titles are blue
+   =================================== */
+.paper-journal a {
+  color: #4a4a44 !important;          /* same grey as the journal line, not blue */
+  text-decoration: underline dotted #999 !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: 3px;
+}
+
+.paper-journal a:hover {
+  color: #01256E !important;          /* turns blue on hover */
+  text-decoration-color: #01256E !important;
+}
