@@ -923,3 +923,16 @@ h3[hidden] {
   color: #01256E !important;          /* turns blue on hover */
   text-decoration-color: #01256E !important;
 }
+
+
+/* ===================================
+   DESKTOP TEXT SIZE
+   Slightly smaller, cleaner text on laptops and desktops (15px instead of 16px).
+   Everything sized in rem/em scales with it; phones and tablets are unchanged.
+   =================================== */
+@media (min-width: 901px) {
+  html { font-size: 15px; }
+  .markdown-body { font-size: 15px; }
+  .simple-nav { font-size: 15px; }
+  .home-links a { font-size: 14.4px; }   /* home buttons keep their original size */
+}
